@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:3b0764&height=400&section=header&text=GOTHY%20SOFTWARE&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Software%20a%20medida%20para%20lo%20que%20no%20admite%20errores&descAlignY=58&descSize=18" alt="Gothy Software: Lo mejor en tecnologia, al alcance de TODOS." width="100%"  />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:3b0764&height=400&section=header&text=GOTHY%20SOFTWARE&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Lo%20mejor%20en%20tecnologia%20al%20alcance%20de%20TODOS.&descAlignY=58&descSize=18" alt="Gothy Software: Lo mejor en tecnologia, al alcance de TODOS." width="100%"  />
 
 **Banca · Salud · Educación · Seguridad · Sector público · Desarrollo a medida**
 
